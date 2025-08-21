@@ -1,0 +1,9 @@
+enabled_lints = [
+]
+disabled_lints = [
+    'W0008',
+    'W0014',
+    'W0037',
+    'W0038',
+    'W0051'
+]
